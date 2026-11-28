@@ -18,6 +18,8 @@ Dua Langit (Two Skies) is an original 2D canvas voxel sandbox game with flipping
 | Restart | R |
 | Pause | Esc |
 
+The gravity chip in the top-right corner pulses during the last 5 seconds before a flip, so you can time a jump or finish a bridge before the sky turns over. Mouse wheel also cycles the hotbar.
+
 ## Blocks
 
 1. **Sky Grass** — turf of the earth island, easy to dig.

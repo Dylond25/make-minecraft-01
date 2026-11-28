@@ -65,6 +65,7 @@ async function main() {
       "Bamboo Bridge (fast to place)",
     ],
     goal: "Collect 6 Fallen Stars before 5:00 runs out; gravity flips every 25s and on each pickup.",
+    gravityWarning: "In the last 5 seconds before a flip the gravity chip pulses, so players can time their moves.",
     gameFiles,
     screenshots: shots,
     stats: { lines: gameSource.split("\n").length, bytes: Buffer.byteLength(gameSource) },

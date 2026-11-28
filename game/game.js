@@ -852,6 +852,7 @@ const ui = {
   timer: document.getElementById("chip-timer"),
   arrow: document.getElementById("grav-arrow"),
   gtime: document.getElementById("grav-time"),
+  gchip: document.getElementById("chip-gravity"),
   hotbar: document.getElementById("hotbar"),
   slotName: document.getElementById("slot-name"),
 };
@@ -899,6 +900,8 @@ function updateHUD() {
   ui.arrow.textContent = gravityArrow(gravity);
   ui.arrow.style.color = gravity.dir > 0 ? "#9fe8ff" : "#f5c451";
   ui.gtime.textContent = Math.ceil(gravity.timer) + "s";
+  // warn during the last five seconds before the sky flips
+  ui.gchip.classList.toggle("warn", gravity.timer <= 5);
 }
 
 // ---------- screens ----------

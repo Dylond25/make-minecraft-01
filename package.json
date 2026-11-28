@@ -11,7 +11,7 @@
     "type": "git",
     "url": "git+https://github.com/Dylond25/make-minecraft-01.git"
   },
-  "keywords": [],
+  "keywords": ["game", "canvas", "sandbox", "voxel", "gravity"],
   "author": "",
   "license": "MIT",
   "type": "module",

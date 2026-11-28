@@ -37,7 +37,7 @@ try {
     const p = d.player();
     p.x = 40.5; p.y = 37; p.vx = 0; p.vy = -2;
     d.gravity().dir = -1;          // falling upward
-    d.gravity().timer = 19;
+    d.gravity().timer = 19;        // above 5s, so the HUD warning pulse stays off in the key art
     d.gravity().flash = 0.9;
   });
   await page.waitForTimeout(420);

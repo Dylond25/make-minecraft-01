@@ -50,6 +50,8 @@
     display: inline-block; transform-origin: center;
   }
   #grav-time { color: #b9b2d6; font-size: 13px; }
+  #chip-gravity.warn { border-color: rgba(245, 196, 81, 0.8); animation: pulse 0.8s infinite; }
+  #chip-gravity.warn #grav-time { color: var(--gold); }
   @keyframes pulse { 50% { opacity: 0.45; } }
 
   #hud-bottom { display: flex; flex-direction: column; align-items: center; gap: 10px; padding-bottom: 18px; }
