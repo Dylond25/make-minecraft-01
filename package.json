@@ -1,0 +1,25 @@
+{
+  "name": "make-minecraft-01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "game.js",
+  "scripts": {
+    "check": "node main.ts",
+    "shots": "node scripts/shots.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dylond25/make-minecraft-01.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Dylond25/make-minecraft-01/issues"
+  },
+  "homepage": "https://github.com/Dylond25/make-minecraft-01#readme",
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
