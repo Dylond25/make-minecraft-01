@@ -1030,6 +1030,10 @@ function selectSlot(i) {
 }
 
 window.addEventListener("keydown", (e) => {
+  if (e.repeat) {
+    if (e.code === "Space" || e.code.startsWith("Arrow")) e.preventDefault();
+    return;
+  }
   if (e.code === "KeyA" || e.code === "ArrowLeft") input.left = true;
   if (e.code === "KeyD" || e.code === "ArrowRight") input.right = true;
   if (e.code === "KeyW" || e.code === "ArrowUp" || e.code === "Space") input.jump = true;
