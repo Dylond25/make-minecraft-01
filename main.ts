@@ -2,9 +2,11 @@
 // Run with: MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cp, mkdir, readFile, readdir, rm, stat, writeFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
 import path from "node:path";
 
-const root = path.dirname(new URL(import.meta.url).pathname);
+// fileURLToPath keeps the path valid on Windows and in directories with spaces.
+const root = path.dirname(fileURLToPath(import.meta.url));
 const outDir = path.resolve(root, process.env.MAKEFUN_OUTPUT_DIR ?? "out");
 const gameDir = path.join(root, "game");
 const shotsDir = path.join(root, "screenshots");
@@ -71,6 +73,9 @@ async function main() {
   await writeFile(path.join(outDir, "dossier.json"), JSON.stringify(dossier, null, 2) + "\n");
   console.log(`built ${path.relative(root, outDir)}/dossier.json`);
   console.log(`copied ${gameFiles.length} game files, ${shots.length} screenshots`);
+  if (shots.length === 0) {
+    console.warn("warning: no screenshots found — the dossier will list none");
+  }
 }
 
 main().catch((err) => {

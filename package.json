@@ -1,8 +1,8 @@
 {
   "name": "make-minecraft-01",
   "version": "1.0.0",
-  "description": "",
-  "main": "game.js",
+  "description": "Dua Langit — a gravity-flipping 2D canvas voxel sandbox between two floating islands.",
+  "main": "game/game.js",
   "scripts": {
     "check": "node main.ts",
     "shots": "node scripts/shots.mjs"
@@ -13,7 +13,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "type": "module",
   "bugs": {
     "url": "https://github.com/Dylond25/make-minecraft-01/issues"
@@ -21,5 +21,9 @@
   "homepage": "https://github.com/Dylond25/make-minecraft-01#readme",
   "devDependencies": {
     "playwright": "^1.49.0"
+  },
+  "notes": {
+    "check": "npm run check builds out/dossier.json (or $MAKEFUN_OUTPUT_DIR) and copies game/ plus screenshots/ into it.",
+    "shots": "npm run shots recaptures the four screenshots from a running game; serve the repo on 127.0.0.1:8123 first, or set GAME_URL. It exits non-zero on any page error."
   }
 }
